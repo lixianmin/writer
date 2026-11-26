@@ -1,18 +1,18 @@
 ---
 source_file: "/Users/xmli/me/writer/notes/computers/i-heart-logs/i-heart-logs.xmind"
 source_name: "i-heart-logs.xmind"
-source_mtime: "2026-11-03 20:12:04"
-source_mtime_ts: 1793707924.013
+source_mtime: "2026-11-10 12:52:29"
+source_mtime_ts: 1794286349.389
 source_size: 591592
-exported_at: "2026-11-07T11:47:20+08:00"
+exported_at: "2026-11-10T12:52:51+08:00"
 generator: "xmind2md 0.1.0"
 ---
 
 # I heart logs
 
 > 📎 原始文件: [i-heart-logs.xmind](file:///Users/xmli/me/writer/notes/computers/i-heart-logs/i-heart-logs.xmind)
-> 🕒 导出时间: 2026-11-07 11:47:20
-> 🗂 源文件修改时间: 2026-11-03 20:12:04
+> 🕒 导出时间: 2026-11-10 12:52:51
+> 🗂 源文件修改时间: 2026-11-10 12:52:29
 
 - 1. Introduction
   - 1. 世人以为kafka处理的是text log，其实是commit log

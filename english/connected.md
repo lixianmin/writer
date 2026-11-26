@@ -7,8 +7,11 @@
 |              |           |      |
 | ------------ | --------- | ---- |
 | are out      | out       |      |
+| are you      | eu        |      |
 | at us        | adus      |      |
+| do you       | zhe       |      |
 | I don't know | I dunno   |      |
+| I'm          | um        |      |
 | I will       | Iw        |      |
 | make it      | makit做到 |      |
 |              |           |      |
